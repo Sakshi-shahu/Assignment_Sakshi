@@ -1,0 +1,21 @@
+# for roles
+
+{
+  "name": "SUPER_ADMIN",
+  "description": "Has full access to all system resources, administrative privileges, user management, and platform configurations."
+}
+
+{
+  "name": "ADMIN",
+  "description": "Manages day-to-day operations, creates assignments, assigns trainers, and oversees student enrollments."
+}
+
+{
+  "name": "TRAINER",
+  "description": "Creates and evaluates assignments, provides feedback, tracks student progress, and manages assigned courses."
+}
+
+{
+  "name": "STUDENT",
+  "description": "Views assigned coursework, submits completed assignments, and tracks personal academic performance."
+}
